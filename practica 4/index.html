@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Web Studio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!--==================== MENÚ ====================-->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-code"></i>
+                CreativeWeb
+            </div>
+
+            <input type="checkbox" id="menu">
+
+            <label for="menu" class="menu-icon">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <ul class="nav-links">
+
+                <li><a href="#inicio">Inicio</a></li>
+
+                <li><a href="#servicios">Servicios</a></li>
+
+                <li><a href="#galeria">Galería</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!--==================== BANNER ====================-->
+
+    <section class="banner" id="inicio">
+
+        <div class="banner-text">
+
+            <h1>Diseñamos sitios web modernos</h1>
+
+            <p>
+                Creamos páginas web profesionales,
+                rápidas, seguras y totalmente responsive.
+            </p>
+
+            <a href="#servicios" class="btn">
+                Conoce nuestros servicios
+            </a>
+
+        </div>
+
+    </section>
+
+    <!--==================== SERVICIOS ====================-->
+
+    <section class="servicios" id="servicios">
+
+        <h2>Nuestros Servicios</h2>
+
+        <p class="subtitulo">
+            Soluciones digitales para empresas y emprendedores.
+        </p>
+
+        <div class="contenedor-servicios">
+
+            <div class="card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Diseño Web</h3>
+
+                <p>
+                    Diseñamos páginas modernas,
+                    atractivas y adaptables a cualquier dispositivo.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-mobile-screen-button"></i>
+
+                <h3>Responsive Design</h3>
+
+                <p>
+                    Tu sitio web funcionará perfectamente
+                    en computadoras, tablets y teléfonos móviles.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-rocket"></i>
+
+                <h3>Optimización</h3>
+
+                <p>
+                    Mejoramos la velocidad y el rendimiento
+                    para ofrecer una excelente experiencia.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--==================== GALERÍA ====================-->
+
+    <section class="galeria" id="galeria">
+
+        <h2>Galería de Proyectos</h2>
+
+        <div class="imagenes">
+
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Diseño Web">
+
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600" alt="Programación">
+
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Código">
+
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="Computadora">
+
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Desarrollo Web">
+
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" alt="Equipo de Trabajo">
+
+        </div>
+
+    </section>
+
+    <!--==================== CONTACTO ====================-->
+
+    <section class="contacto" id="contacto">
+
+        <h2>Contáctanos</h2>
+
+        <form id="formulario">
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre"
+                required>
+
+            <input
+                type="email"
+                id="correo"
+                placeholder="Correo Electrónico"
+                required>
+
+            <input
+                type="text"
+                id="direccion"
+                placeholder="Dirección"
+                required>
+
+            <textarea
+                id="mensaje"
+                rows="6"
+                placeholder="Escribe tu mensaje"
+                required></textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+        <div id="resultado"></div>
+
+    </section>
+        <script>
+
+        const formulario = document.getElementById("formulario");
+
+        formulario.addEventListener("submit", function(e){
+
+            e.preventDefault();
+
+            let nombre = document.getElementById("nombre").value;
+            let correo = document.getElementById("correo").value;
+            let direccion = document.getElementById("direccion").value;
+            let mensaje = document.getElementById("mensaje").value;
+
+            document.getElementById("resultado").innerHTML = `
+
+                <div class="datos">
+
+                    <h3>Datos enviados correctamente</h3>
+
+                    <p><strong>Nombre:</strong> ${nombre}</p>
+
+                    <p><strong>Correo:</strong> ${correo}</p>
+
+                    <p><strong>Dirección:</strong> ${direccion}</p>
+
+                    <p><strong>Mensaje:</strong> ${mensaje}</p>
+
+                </div>
+
+            `;
+
+            formulario.reset();
+
+        });
+
+    </script>
+
+    <!--==================== FOOTER ====================-->
+
+    <footer>
+
+        <div class="footer-contenido">
+
+            <h3>CreativeWeb</h3>
+
+            <p>
+                Creamos páginas web modernas, rápidas y profesionales.
+            </p>
+
+            <div class="redes">
+
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+
+            </div>
+
+            <p class="copy">
+                © 2026 CreativeWeb | Práctica N°4 HTML y CSS
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
